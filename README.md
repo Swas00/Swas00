@@ -48,14 +48,14 @@
 <!--OPS_START-->
 | Service | Runtime | Last deploy | Brief |
 |:--|:--|:--|:--|
-| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | today | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
-| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | yesterday | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
-| [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 6d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
-| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 20d ago | _Still cooking._ |
-| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 26d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
-| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 31d ago | _Still cooking._ |
-| [**sovereign-proof**](https://github.com/Swas00/sovereign-proof) | `TypeScript` | 35d ago | _Still cooking._ |
-| [**portfolio**](https://github.com/Swas00/portfolio) · [live](https://portfolio-mu-weld-68.vercel.app) | `TypeScript` | 39d ago | _Still cooking._ |
+| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | yesterday | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
+| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 2d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
+| [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 7d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
+| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 21d ago | _Still cooking._ |
+| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 27d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
+| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 32d ago | _Still cooking._ |
+| [**sovereign-proof**](https://github.com/Swas00/sovereign-proof) | `TypeScript` | 36d ago | _Still cooking._ |
+| [**portfolio**](https://github.com/Swas00/portfolio) · [live](https://portfolio-mu-weld-68.vercel.app) | `TypeScript` | 40d ago | _Still cooking._ |
 <!--OPS_END-->
 
 <div align="center">
