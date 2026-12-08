@@ -48,14 +48,14 @@
 <!--OPS_START-->
 | Service | Runtime | Last deploy | Brief |
 |:--|:--|:--|:--|
-| [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 2d ago | _Still cooking._ |
+| [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 3d ago | _Still cooking._ |
 | [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 5d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
-| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 7d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
-| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 8d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
-| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 27d ago | _Still cooking._ |
-| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 33d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
-| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 38d ago | _Still cooking._ |
-| [**sovereign-proof**](https://github.com/Swas00/sovereign-proof) | `TypeScript` | 42d ago | _Still cooking._ |
+| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 8d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
+| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 9d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
+| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 28d ago | _Still cooking._ |
+| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 34d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
+| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 39d ago | _Still cooking._ |
+| [**sovereign-proof**](https://github.com/Swas00/sovereign-proof) | `TypeScript` | 43d ago | _Still cooking._ |
 <!--OPS_END-->
 
 <div align="center">
