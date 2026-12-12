@@ -48,14 +48,14 @@
 <!--OPS_START-->
 | Service | Runtime | Last deploy | Brief |
 |:--|:--|:--|:--|
-| [**student-performance-analytics**](https://github.com/Swas00/student-performance-analytics) | `Python` | yesterday | _Still cooking._ |
+| [**student-performance-analytics**](https://github.com/Swas00/student-performance-analytics) | `Python` | 2d ago | _Still cooking._ |
 | [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 2d ago | _Still cooking._ |
-| [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 8d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
-| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 10d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
-| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 12d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
-| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 30d ago | _Still cooking._ |
-| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 36d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
-| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 42d ago | _Still cooking._ |
+| [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 9d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
+| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 11d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
+| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 13d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
+| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 31d ago | _Still cooking._ |
+| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 37d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
+| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 43d ago | _Still cooking._ |
 <!--OPS_END-->
 
 <div align="center">
