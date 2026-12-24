@@ -55,7 +55,7 @@
 | [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 24d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
 | [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 43d ago | _Still cooking._ |
 | [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 49d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
-| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 54d ago | _Still cooking._ |
+| [**verity**](https://github.com/Swas00/verity) · [live](https://verity-two-delta.vercel.app) | `JavaScript` | 55d ago | _Still cooking._ |
 <!--OPS_END-->
 
 <div align="center">
