@@ -53,7 +53,7 @@
 | [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 18d ago | _Still cooking._ |
 | [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 25d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
 | [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 27d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
-| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 28d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
+| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 29d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
 | [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 47d ago | _Still cooking._ |
 | [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 53d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
 <!--OPS_END-->
