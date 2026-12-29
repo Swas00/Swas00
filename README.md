@@ -49,13 +49,13 @@
 | Service | Runtime | Last deploy | Brief |
 |:--|:--|:--|:--|
 | [**ghar-ki-awaaz**](https://github.com/Swas00/ghar-ki-awaaz) · [live](https://ghar-ki-awaaz.vercel.app) | `TypeScript` | today | _Still cooking._ |
-| [**student-performance-analytics**](https://github.com/Swas00/student-performance-analytics) | `Python` | 18d ago | _Still cooking._ |
-| [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 19d ago | _Still cooking._ |
-| [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 26d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
-| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 28d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
+| [**student-performance-analytics**](https://github.com/Swas00/student-performance-analytics) | `Python` | 19d ago | _Still cooking._ |
+| [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 20d ago | _Still cooking._ |
+| [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 27d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
+| [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 29d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
 | [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 30d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
-| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 48d ago | _Still cooking._ |
-| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 54d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
+| [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 49d ago | _Still cooking._ |
+| [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 55d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
 <!--OPS_END-->
 
 <div align="center">
