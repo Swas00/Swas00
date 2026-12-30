@@ -48,7 +48,7 @@
 <!--OPS_START-->
 | Service | Runtime | Last deploy | Brief |
 |:--|:--|:--|:--|
-| [**ghar-ki-awaaz**](https://github.com/Swas00/ghar-ki-awaaz) · [live](https://ghar-ki-awaaz.vercel.app) | `TypeScript` | today | _Still cooking._ |
+| [**ghar-ki-awaaz**](https://github.com/Swas00/ghar-ki-awaaz) · [live](https://ghar-ki-awaaz.vercel.app) | `TypeScript` | yesterday | _Still cooking._ |
 | [**student-performance-analytics**](https://github.com/Swas00/student-performance-analytics) | `Python` | 19d ago | _Still cooking._ |
 | [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 20d ago | _Still cooking._ |
 | [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 27d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
