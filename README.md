@@ -48,12 +48,12 @@
 <!--OPS_START-->
 | Service | Runtime | Last deploy | Brief |
 |:--|:--|:--|:--|
-| [**ghar-ki-awaaz**](https://github.com/Swas00/ghar-ki-awaaz) · [live](https://ghar-ki-awaaz.vercel.app) | `TypeScript` | 2d ago | _Still cooking._ |
+| [**ghar-ki-awaaz**](https://github.com/Swas00/ghar-ki-awaaz) · [live](https://ghar-ki-awaaz.vercel.app) | `TypeScript` | 3d ago | _Still cooking._ |
 | [**student-performance-analytics**](https://github.com/Swas00/student-performance-analytics) | `Python` | 21d ago | _Still cooking._ |
 | [**DropoutGuard-AI**](https://github.com/Swas00/DropoutGuard-AI) | `TypeScript` | 22d ago | _Still cooking._ |
 | [**order-to-audit**](https://github.com/Swas00/order-to-audit) | `Python` | 29d ago | Order-to-Audit system for a small food manufacturer (internship prototype) |
 | [**verifyai**](https://github.com/Swas00/verifyai) | `JavaScript` | 31d ago | AI-powered document screening system for identity/travel document forgery detection (SIH PS… |
-| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 32d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
+| [**campuspulse**](https://github.com/Swas00/campuspulse) | `Python` | 33d ago | CampusPulse: real-time environmental health and activity advisor for CHRIST University… |
 | [**scamalert**](https://github.com/Swas00/scamalert) · [live](https://scamalert-tau.vercel.app) | `Python` | 51d ago | _Still cooking._ |
 | [**vapt-agent**](https://github.com/Swas00/vapt-agent) | `Python` | 57d ago | AI-powered unified VAPT agent -- DataOps Innovation Hackathon (PS-1) |
 <!--OPS_END-->
