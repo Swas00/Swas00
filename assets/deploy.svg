@@ -15,51 +15,51 @@ text{font-family:system-ui,-apple-system,'SF Pro Text','Segoe UI',Roboto,'Helvet
 <g clip-path="url(#card)">
 <rect width="830" height="202" rx="18" fill="#071425"/><circle cx="28" cy="30" r="3.5" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="40" y="34" class="label" style="fill:#aac3e2">DEPLOYMENT LOG</text><text x="802" y="34" class="label" text-anchor="end">last 30 days &#183; 12 deploys &#183; 12h windows</text><line x1="28" y1="48" x2="802" y2="48" stroke="#1c3556"/>
 <line x1="226.0" y1="82" x2="226.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="229.0" y="74" class="mono" font-size="9" fill="#7f9bbf">02 Dec</text>
+<text x="229.0" y="74" class="mono" font-size="9" fill="#7f9bbf">03 Dec</text>
 <line x1="244.3" y1="82" x2="244.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
+<rect x="262.7" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="262.7" y1="82" x2="262.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <rect x="281.0" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="281.0" y1="82" x2="281.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="284.0" y="74" class="mono" font-size="9" fill="#7f9bbf">05 Dec</text>
-<rect x="299.3" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
+<text x="284.0" y="74" class="mono" font-size="9" fill="#7f9bbf">06 Dec</text>
 <line x1="299.3" y1="82" x2="299.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="317.7" y1="82" x2="317.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="336.0" y1="82" x2="336.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="339.0" y="74" class="mono" font-size="9" fill="#7f9bbf">08 Dec</text>
+<text x="339.0" y="74" class="mono" font-size="9" fill="#7f9bbf">09 Dec</text>
 <line x1="354.3" y1="82" x2="354.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="372.7" y1="82" x2="372.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
+<rect x="391.0" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="391.0" y1="82" x2="391.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="394.0" y="74" class="mono" font-size="9" fill="#7f9bbf">11 Dec</text>
+<text x="394.0" y="74" class="mono" font-size="9" fill="#7f9bbf">12 Dec</text>
 <rect x="409.3" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="409.3" y1="82" x2="409.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<rect x="427.7" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="427.7" y1="82" x2="427.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="446.0" y1="82" x2="446.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="449.0" y="74" class="mono" font-size="9" fill="#7f9bbf">14 Dec</text>
+<text x="449.0" y="74" class="mono" font-size="9" fill="#7f9bbf">15 Dec</text>
 <line x1="464.3" y1="82" x2="464.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="482.7" y1="82" x2="482.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="501.0" y1="82" x2="501.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="504.0" y="74" class="mono" font-size="9" fill="#7f9bbf">17 Dec</text>
+<text x="504.0" y="74" class="mono" font-size="9" fill="#7f9bbf">18 Dec</text>
+<rect x="519.3" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="519.3" y1="82" x2="519.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <rect x="537.7" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="537.7" y1="82" x2="537.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<rect x="556.0" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="556.0" y1="82" x2="556.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="559.0" y="74" class="mono" font-size="9" fill="#7f9bbf">20 Dec</text>
+<text x="559.0" y="74" class="mono" font-size="9" fill="#7f9bbf">21 Dec</text>
 <line x1="574.3" y1="82" x2="574.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="592.7" y1="82" x2="592.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="611.0" y1="82" x2="611.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="614.0" y="74" class="mono" font-size="9" fill="#7f9bbf">23 Dec</text>
+<text x="614.0" y="74" class="mono" font-size="9" fill="#7f9bbf">24 Dec</text>
 <line x1="629.3" y1="82" x2="629.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
+<rect x="647.7" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="647.7" y1="82" x2="647.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <rect x="666.0" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
 <line x1="666.0" y1="82" x2="666.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="669.0" y="74" class="mono" font-size="9" fill="#7f9bbf">26 Dec</text>
-<rect x="684.3" y="82" width="18.3" height="50" fill="#a78bfa" fill-opacity=".05"/>
+<text x="669.0" y="74" class="mono" font-size="9" fill="#7f9bbf">27 Dec</text>
 <line x1="684.3" y1="82" x2="684.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="702.7" y1="82" x2="702.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="721.0" y1="82" x2="721.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
-<text x="724.0" y="74" class="mono" font-size="9" fill="#7f9bbf">29 Dec</text>
+<text x="724.0" y="74" class="mono" font-size="9" fill="#7f9bbf">30 Dec</text>
 <line x1="739.3" y1="82" x2="739.3" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="757.7" y1="82" x2="757.7" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
 <line x1="776.0" y1="82" x2="776.0" y2="132" stroke="#1c3556" stroke-opacity=".7" stroke-dasharray="1 4"/>
@@ -112,15 +112,15 @@ text{font-family:system-ui,-apple-system,'SF Pro Text','Segoe UI',Roboto,'Helvet
 <circle cx="606.4" cy="114" r="1.3" fill="#1c3556"/>
 <circle cx="615.6" cy="114" r="1.3" fill="#1c3556"/>
 <circle cx="624.8" cy="114" r="1.3" fill="#1c3556"/>
-<circle cx="633.9" cy="114" r="1.3" fill="#1c3556"/>
-<circle cx="643.1" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.56" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;5.0;5.0" keyTimes="0.0000;0.4179;0.4536;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
-<circle cx="652.2" cy="114" r="1.3" fill="#1c3556"/>
-<circle cx="661.4" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.90" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;7.6;7.6" keyTimes="0.0000;0.4345;0.4702;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
-<circle cx="670.6" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.68" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;6.1;6.1" keyTimes="0.0000;0.4429;0.4786;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
-<circle cx="679.8" cy="114" r="1.3" fill="#1c3556"/>
-<circle cx="688.9" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.56" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;5.0;5.0" keyTimes="0.0000;0.4595;0.4952;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
-<circle cx="698.1" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.68" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;6.1;6.1" keyTimes="0.0000;0.4679;0.5036;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
-<circle cx="707.2" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.68" stroke="#4cc2ff" stroke-width="1" filter="url(#glow)"><animate attributeName="r" values="0;0;6.1;6.1" keyTimes="0.0000;0.4762;0.5119;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
+<circle cx="633.9" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.56" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;5.0;5.0" keyTimes="0.0000;0.4095;0.4452;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
+<circle cx="643.1" cy="114" r="1.3" fill="#1c3556"/>
+<circle cx="652.2" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.90" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;7.6;7.6" keyTimes="0.0000;0.4262;0.4619;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
+<circle cx="661.4" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.68" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;6.1;6.1" keyTimes="0.0000;0.4345;0.4702;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
+<circle cx="670.6" cy="114" r="1.3" fill="#1c3556"/>
+<circle cx="679.8" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.56" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;5.0;5.0" keyTimes="0.0000;0.4512;0.4869;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
+<circle cx="688.9" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.68" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;6.1;6.1" keyTimes="0.0000;0.4595;0.4952;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
+<circle cx="698.1" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.56" stroke="#4cc2ff" stroke-width="1"><animate attributeName="r" values="0;0;5.0;5.0" keyTimes="0.0000;0.4679;0.5036;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
+<circle cx="707.2" cy="114" r="0" fill="#4cc2ff" fill-opacity="0.56" stroke="#4cc2ff" stroke-width="1" filter="url(#glow)"><animate attributeName="r" values="0;0;5.0;5.0" keyTimes="0.0000;0.4762;0.5119;1.0000" dur="14.0s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 1.4 .4 1;0 0 1 1"/></circle>
 <circle cx="716.4" cy="114" r="1.3" fill="#1c3556"/>
 <circle cx="725.6" cy="114" r="1.3" fill="#1c3556"/>
 <circle cx="734.8" cy="114" r="1.3" fill="#1c3556"/>
@@ -128,7 +128,7 @@ text{font-family:system-ui,-apple-system,'SF Pro Text','Segoe UI',Roboto,'Helvet
 <circle cx="753.1" cy="114" r="1.3" fill="#1c3556"/>
 <circle cx="762.2" cy="114" r="1.3" fill="#1c3556"/>
 <circle cx="771.4" cy="114" r="1.3" fill="#1c3556"/>
-<path d="M643.1,114 L661.4,114 L670.6,114 L688.9,114 L698.1,114 L707.2,114" fill="none" stroke="#4cc2ff" stroke-opacity=".28" stroke-width="1.2"/>
+<path d="M633.9,114 L652.2,114 L661.4,114 L679.8,114 L688.9,114 L698.1,114 L707.2,114" fill="none" stroke="#4cc2ff" stroke-opacity=".28" stroke-width="1.2"/>
 <circle cx="707.2" cy="114" r="4" fill="none" stroke="#4cc2ff" stroke-width="1.3" opacity="0"><animate attributeName="r" values="4;18" dur="2.6s" begin="8.40s;22.40s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.6s" begin="8.40s;22.40s" repeatCount="indefinite"/></circle>
 <rect x="226" y="80" width="2" height="56" fill="#2dd4bf" filter="url(#glow)" opacity="0"><animate attributeName="x" values="226;226;776;776" keyTimes="0.0000;0.0429;0.5429;1.0000" dur="14.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0.0000;0.0429;0.5429;1.0000" dur="14.0s" repeatCount="indefinite"/></rect>
 <line x1="776" y1="80" x2="776" y2="136" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 3"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></line>
